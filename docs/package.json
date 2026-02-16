@@ -10,9 +10,9 @@
         "gen:api": "typedoc"
     },
     "devDependencies": {
-        "typedoc": "^0.28.15",
-        "typedoc-plugin-markdown": "^4.0.0",
+        "typedoc": "^0.28.17",
+        "typedoc-plugin-markdown": "^4.10.0",
         "vitepress": "^1.0.0",
-        "vue": "^3.4.0"
+        "vue": "^3.5.28"
     }
 }
